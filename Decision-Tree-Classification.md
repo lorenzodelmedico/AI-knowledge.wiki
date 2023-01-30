@@ -11,6 +11,8 @@
 * Leaf or Terminal Node: This is the end of the decision tree where it cannot be split into further sub-nodes.
 * Pruning: Removing a sub-node from the tree is called pruning.
 
+![decisiontree expanded](https://cdn-images-1.medium.com/max/1024/0*sE2yI-WvzJKNhdme.png)
+
 ## How it works: 
 
 Root nood is selected based on results from Attribute Selection Measure (such as Gini index, IG, Gain ratio).
