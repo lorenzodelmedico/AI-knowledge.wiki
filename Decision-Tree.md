@@ -1,4 +1,4 @@
-# Supervised machine learning algorithm. 
+# Supervised machine learning algorithm (classification & regression)
 
 Follows a set of if-else conditions to classify the data based on conditions. 
 
