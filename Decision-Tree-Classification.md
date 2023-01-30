@@ -1,6 +1,6 @@
 # Supervised machine learning algorithm. 
 
-Follows a set of if-else conditions to visualize the data and classify it according to the conditions.
+Follows a set of if-else conditions to classify the data based on conditions. 
 
 ## Important terminology: 
 
