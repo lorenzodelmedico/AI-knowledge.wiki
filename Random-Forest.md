@@ -6,7 +6,7 @@ Ensemble method are algorithm that combine multiple models to improve the predic
 
 Random forest rely on bagging (bootstrap and aggregating)
 
-Bagging is a technique that trains multiple models on different **random ** samples of the training data and then combines their predictions. For classification majority voting is used, while averaging is in use for regression. This helps to reduce the variance of the model and increase its stability. 
+Bagging is a technique that trains multiple models on different **random** samples of the training data and then combines their predictions. For classification majority voting is used, while averaging is in use for regression. This helps to reduce the variance of the model and increase its stability. 
 
 
 ![bagging workflow](https://editor.analyticsvidhya.com/uploads/4661536426211ba43ea612c8e1a6a1ed45507.png)
