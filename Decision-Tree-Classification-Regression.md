@@ -24,6 +24,10 @@ Root nood is selected based on results from Attribute Selection Measure (such as
 Information gain/gain ratio are suitable for discrete data, while Gini index is often used for continuous data.
 Can overfit on the data and is very sensitive to change in dataset. It's good to capture non-linear patterns in a dataset. 
 
+## Target variable 
+
+Classification is used for discrete while Regression is used for continuous target. 
+
 ## Source:
 
 https://www.youtube.com/watch?v=ZVR2Way4nwQ&t=157s
