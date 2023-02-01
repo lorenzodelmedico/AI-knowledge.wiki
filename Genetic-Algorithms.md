@@ -48,5 +48,7 @@ Algorithms stop either when number of max generation as been reached or if conve
 Source: 
 
 https://en.wikipedia.org/wiki/Genetic_algorithm
+***
 https://www.section.io/engineering-education/the-basics-of-genetic-algorithms-in-ml/
+***
 https://towardsdatascience.com/introduction-to-genetic-algorithms-including-example-code-e396e98d8bf3
